@@ -134,6 +134,7 @@ export default function Layout({ children }) {
 
           <div className="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3 text-white/50 text-xs">
             <span>© {new Date().getFullYear()} Rixxer. Todos os direitos reservados.</span>
+            <Link href="/privacidade" className="hover:text-[#3AACB8] transition-colors duration-200">Política de Privacidade</Link>
             <span>Feito com 💜 pela Rixxer</span>
           </div>
         </div>
