@@ -81,11 +81,11 @@ export default function PrivacidadePage() {
 
         <Secao n={3} titulo="Sistema interno e acesso às contas dos clientes">
           <p>
-            Usamos um sistema interno de gestão (&ldquo;Rixxer Hub&rdquo;) para acompanhar o desempenho das contas que administramos. Para isso, e somente depois de o cliente nos autorizar, o sistema se conecta às APIs oficiais de plataformas como Meta (Instagram e Facebook) e Pinterest.
+            Usamos um sistema interno de gestão (&ldquo;Rixxer Hub&rdquo;) para acompanhar o desempenho das contas que administramos. Para isso, e somente depois de o cliente nos autorizar, o sistema se conecta às APIs oficiais de plataformas como Meta (Instagram e Facebook), Pinterest e Google/YouTube.
           </p>
           <Sub>Que dados acessamos</Sub>
           <p>Apenas métricas agregadas de desempenho da conta autorizada, como:</p>
-          <Lista itens={['número de seguidores;', 'alcance e impressões (visualizações);', 'interações e engajamentos;', 'cliques e visitas ao perfil.']} />
+          <Lista itens={['número de seguidores;', 'alcance e impressões (visualizações);', 'interações e engajamentos;', 'cliques e visitas ao perfil;', 'no YouTube: inscritos, visualizações, interações e espectadores únicos do canal (via YouTube Analytics API e YouTube Data API, com acesso somente leitura).']} />
           <Sub>O que não fazemos</Sub>
           <Lista itens={[
             'Não publicamos, editamos nem apagamos conteúdo nas contas por meio dessa conexão. O acesso é de somente leitura.',
@@ -122,6 +122,7 @@ export default function PrivacidadePage() {
           <Lista itens={[
             'Instagram/Facebook: nas configurações da conta ou da Página, em aplicativos e sites conectados / acesso de parceiros do Business Manager.',
             'Pinterest: em Configurações → Contas → Aplicativos autorizados.',
+            <>Google/YouTube: em <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer" className="text-[#3AACB8] hover:underline">myaccount.google.com/permissions</a>, removendo o acesso do app &ldquo;Rixxer Hub&rdquo;.</>,
           ]} />
           <p>
             Também pode pedir a revogação e a exclusão pelo contato acima. Depois da revogação, deixamos de acessar a conta.
@@ -131,6 +132,12 @@ export default function PrivacidadePage() {
         <Secao n={8} titulo="Direitos do titular (LGPD)">
           <p>
             Conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você pode solicitar: confirmação do tratamento, acesso, correção, anonimização ou exclusão dos dados, informação sobre compartilhamento e revogação do consentimento. Escreva para {mail}.
+          </p>
+          <Sub>Dados de usuário do Google</Sub>
+          <p>
+            O uso e a transferência, para qualquer outro app, das informações recebidas das APIs do Google seguem a{' '}
+            <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer" className="text-[#3AACB8] hover:underline">Política de Dados do Usuário dos Serviços de API do Google</a>
+            , incluindo os requisitos de Uso Limitado. Usamos os dados do YouTube apenas para exibir e relatar o desempenho do canal ao próprio cliente, não os transferimos a terceiros, não os usamos para publicidade e nenhuma pessoa os lê, exceto para segurança, obrigação legal ou com consentimento.
           </p>
         </Secao>
 
